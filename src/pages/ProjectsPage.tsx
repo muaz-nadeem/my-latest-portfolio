@@ -40,7 +40,7 @@ export default function ProjectsPage() {
           <div className="col-lg-8">
             <h1 className="pf-all__title">All projects</h1>
             <p className="pf-all__intro fz-font-lg neutral-500 mb-0">
-              {TOTAL} projects, from LLM agents and computer vision to the C++ programs I started with.
+              {TOTAL} projects, from LLM agents and computer vision to full stack apps and cloud deployment.
             </p>
           </div>
           <div className="col-lg-4 d-flex justify-content-lg-end">

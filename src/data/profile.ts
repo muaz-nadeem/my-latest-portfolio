@@ -236,20 +236,6 @@ export const PROJECT_GROUPS: { title: string; projects: ShortProject[] }[] = [
       },
     ],
   },
-  {
-    title: "Early C++ programs",
-    projects: [
-      {
-        title: "Strategic Five",
-        desc: "Two-player strategy game on a 25-square board.",
-        stack: "C++",
-        href: "https://github.com/muaz-nadeem/strategic-five-game-cpp",
-      },
-      { title: "Tic-Tac-Toe", desc: "The classic game, played in the terminal.", stack: "C++", href: "https://github.com/muaz-nadeem/tic-tac-toe-cpp" },
-      { title: "Hangman", desc: "Word-guessing game for the terminal.", stack: "C++", href: "https://github.com/muaz-nadeem/hangman-game-cpp" },
-      { title: "Spinning Donut", desc: "A rotating 3D donut drawn with text characters.", stack: "C++", href: "https://github.com/muaz-nadeem/spinning-donut-cpp" },
-    ],
-  },
 ];
 
 export const STATS = [
