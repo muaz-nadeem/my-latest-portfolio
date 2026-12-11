@@ -21,7 +21,7 @@ export default function Header5({ onOpenMenu }: { onOpenMenu?: () => void }) {
                 <ul>
                   {NAV_LINKS.map((item) => (
                     <li key={item.id}>
-                      <a href={`#${item.id}`} data-scroll-to="">
+                      <a href={`/#${item.id}`} data-scroll-to="">
                         <span className="at-link-swap">
                           <span className="text-1">{item.label}</span>
                           <span className="text-2" aria-hidden="true">{item.label}</span>

@@ -56,6 +56,15 @@
 .pf-more__title a { display: inline-flex; align-items: center; gap: 8px; color: inherit; }
 .pf-more__title a:hover { color: var(--at-theme-primary); }
 
+/* All projects page */
+.pf-all { padding-top: 150px; }
+.pf-all__title { font-size: clamp(44px, 6vw, 88px); line-height: 1.05; letter-spacing: -0.05em; margin-bottom: 18px; }
+.pf-all__intro { max-width: 560px; }
+.pf-short { display: flex; flex-direction: column; gap: 14px; height: 100%; padding: 26px; border: 1px solid var(--at-neutral-100, #dfdfdf); border-radius: 20px; }
+.pf-short__title { font-size: 22px; line-height: 1.25; letter-spacing: -0.02em; margin: 0; }
+.pf-short__note { display: block; margin-top: 4px; color: var(--at-neutral-500); font-size: 15px; }
+.pf-short p { color: var(--at-neutral-700, #3d3d3d); line-height: 1.55; }
+
 /* Numbers */
 .pf-stat strong { display: block; color: var(--at-neutral-900); font-size: clamp(48px, 6vw, 88px); font-weight: 600; line-height: 1; letter-spacing: -0.05em; }
 .pf-stat .odometer { letter-spacing: inherit; font: inherit; color: inherit; }
@@ -99,6 +108,7 @@
   .block-journey .pf-journey-item { grid-template-columns: 1fr; gap: 6px; }
 }
 @media (max-width: 767px) {
+  .pf-all { padding-top: 120px; }
   .pf-hero__figure { padding-top: 24px; }
   .pf-hero__figure img { height: 360px; }
   .pf-hero__side.order-2 { padding-top: 28px; }

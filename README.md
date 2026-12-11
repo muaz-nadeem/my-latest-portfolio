@@ -47,6 +47,7 @@ Then open the address Vite prints, usually http://localhost:5173.
 | --- | --- |
 | `src/data/profile.ts` | All the site's content: bio, skills, projects, experience and achievements |
 | `src/shared/sections/index-5/` | The page sections and their styles |
+| `src/pages/ProjectsPage.tsx` | The all-projects page at `/projects` |
 | `src/layouts/MainLayout.tsx` | Header, side menu, footer and smooth scrolling |
 | `public/assets/portfolio/` | Portrait and project images |
 

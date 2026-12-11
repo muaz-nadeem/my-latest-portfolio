@@ -22,7 +22,7 @@ export default function PortfolioSideBar({ open, onClose }: Props) {
 
           <nav className="pf-side-nav" aria-label="Page sections">
             {NAV_LINKS.map((item) => (
-              <a key={item.id} href={`#${item.id}`} data-scroll-to="">
+              <a key={item.id} href={`/#${item.id}`} data-scroll-to="">
                 {item.label}
               </a>
             ))}

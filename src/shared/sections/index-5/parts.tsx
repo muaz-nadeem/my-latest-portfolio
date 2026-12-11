@@ -1,4 +1,5 @@
 import type { ReactNode } from "react";
+import { Link } from "react-router-dom";
 
 /** Small building blocks shared by the personal portfolio sections. */
 
@@ -40,24 +41,30 @@ type CtaProps = {
   newTab?: boolean;
 };
 
-/** The template's animated pill button, for in-page anchors, files and external links. */
+/** The template's animated pill button, for site pages, in-page anchors, files and external links. */
 export function CtaButton({ href, children, className = "", pieceClass = "", newTab = false }: CtaProps) {
   const link = {
     href,
     ...(href.startsWith("#") ? { "data-scroll-to": "" } : {}),
     ...(newTab ? { target: "_blank", rel: "noopener noreferrer" } : {}),
   };
+  const piece = (pieceName: string, content: ReactNode, hidden = false) => {
+    const props = {
+      className: `${pieceName} ${pieceClass}`,
+      ...(hidden ? { "aria-hidden": true, tabIndex: -1 } : {}),
+    };
+    // Site pages go through the router; everything else is a plain link.
+    return href.startsWith("/") && !newTab ? (
+      <Link to={href} {...props}>{content}</Link>
+    ) : (
+      <a {...link} {...props}>{content}</a>
+    );
+  };
   return (
     <div className={`at-btn-group ${className}`}>
-      <a {...link} className={`at-btn-circle ${pieceClass}`} aria-hidden="true" tabIndex={-1}>
-        <ArrowTurn />
-      </a>
-      <a {...link} className={`at-btn z-index-1 ${pieceClass}`}>
-        {children}
-      </a>
-      <a {...link} className={`at-btn-circle ${pieceClass}`} aria-hidden="true" tabIndex={-1}>
-        <ArrowTurn />
-      </a>
+      {piece("at-btn-circle", <ArrowTurn />, true)}
+      {piece("at-btn z-index-1", children)}
+      {piece("at-btn-circle", <ArrowTurn />, true)}
     </div>
   );
 }

@@ -131,7 +131,10 @@ export const PROJECTS: Project[] = [
   },
 ];
 
-export const MORE_PROJECTS: { title: string; desc: string; stack: string; href?: string }[] = [
+export type ShortProject = { title: string; desc: string; stack: string; href?: string; note?: string };
+
+/** Listed under the main projects on the homepage, and on the all-projects page. */
+export const MORE_PROJECTS: ShortProject[] = [
   {
     title: "Quran Chat",
     desc: "Cross-platform app that streams AI answers about the Quran with verse references.",
@@ -147,6 +150,105 @@ export const MORE_PROJECTS: { title: string; desc: string; stack: string; href?:
     title: "InterviewIQ",
     desc: "Interview prep with live transcription, generated question banks and progress tracking.",
     stack: "Next.js, FastAPI, Groq Whisper",
+  },
+];
+
+/** Everything on /projects after the main projects. */
+export const PROJECT_GROUPS: { title: string; projects: ShortProject[] }[] = [
+  {
+    title: "AI products",
+    projects: [
+      ...MORE_PROJECTS,
+      {
+        title: "MockMate",
+        desc: "Mock interviews held by voice with an AI interviewer, then scored feedback on the transcript.",
+        stack: "Next.js, Vapi, Gemini, Firebase",
+        href: "https://github.com/muaz-nadeem/mockmate-AI",
+      },
+      {
+        title: "Pulse",
+        desc: "Productivity app that plans your day around tasks and mood, with a Chrome extension that blocks distractions.",
+        stack: "Next.js, Supabase, Gemini, Chrome extension",
+        href: "https://github.com/muaz-nadeem/PULSE-AI-PROJECT",
+      },
+      {
+        title: "Homework Problem Solver",
+        desc: "Solves a homework problem step by step, explains the key concepts and generates similar practice questions.",
+        stack: "React, TypeScript, Express, Gemini, Prisma",
+        href: "https://github.com/muaz-nadeem/adaptive-learning-path-generator",
+      },
+    ],
+  },
+  {
+    title: "Internship and university work",
+    projects: [
+      {
+        title: "AI E-commerce Platform",
+        desc: "Online store with AI product comparison and recommendations, plus a chatbot for finding products.",
+        stack: "Full stack, AI chatbot",
+        note: "Netroots Technology",
+      },
+      {
+        title: "Shoe Brand ERP",
+        desc: "ERP system covering a shoe brand's core operations and business data.",
+        stack: "Full stack, ERP",
+        note: "Netroots Technology",
+      },
+      {
+        title: "Company Website Redesign",
+        desc: "Redesigned a 15-page production website, with SEO, accessibility and performance work.",
+        stack: "React, Tailwind CSS",
+        note: "Software Productivity Strategists",
+      },
+      {
+        title: "ORIC Dashboard",
+        desc: "University dashboard where 100+ professors display their research.",
+        stack: "Web app",
+        note: "Microsoft Club GIKI",
+      },
+    ],
+  },
+  {
+    title: "Full stack and course projects",
+    projects: [
+      {
+        title: "Fleet Management App",
+        desc: "Ride booking with live map tracking, and separate areas for customers, drivers and admins.",
+        stack: "Flask, PostgreSQL, Leaflet, Bootstrap",
+      },
+      {
+        title: "Ride Service App",
+        desc: "Ride-hailing app with map-based booking for riders and drivers, built for a databases course.",
+        stack: "React, Flask, PostgreSQL, Leaflet",
+        href: "https://github.com/muaz-nadeem/DBMS-Project---Ride-Service-Application",
+        note: "Team project",
+      },
+      {
+        title: "Relative Grading System",
+        desc: "Instructors upload scores as CSV, choose relative or absolute grading, and review grade insights.",
+        stack: "Flask, SQLAlchemy, pandas, SciPy",
+      },
+      {
+        title: "Cash Flow Minimizer",
+        desc: "Settles debts within a group using as few payments as possible, with undo, redo and saved history.",
+        stack: "C++, graphs, binary search tree",
+        href: "https://github.com/muaz-nadeem/cash_flow_minimizer",
+      },
+    ],
+  },
+  {
+    title: "Early C++ programs",
+    projects: [
+      {
+        title: "Strategic Five",
+        desc: "Two-player strategy game on a 25-square board.",
+        stack: "C++",
+        href: "https://github.com/muaz-nadeem/strategic-five-game-cpp",
+      },
+      { title: "Tic-Tac-Toe", desc: "The classic game, played in the terminal.", stack: "C++", href: "https://github.com/muaz-nadeem/tic-tac-toe-cpp" },
+      { title: "Hangman", desc: "Word-guessing game for the terminal.", stack: "C++", href: "https://github.com/muaz-nadeem/hangman-game-cpp" },
+      { title: "Spinning Donut", desc: "A rotating 3D donut drawn with text characters.", stack: "C++", href: "https://github.com/muaz-nadeem/spinning-donut-cpp" },
+    ],
   },
 ];
 
