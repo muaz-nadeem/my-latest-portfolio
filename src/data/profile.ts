@@ -161,10 +161,10 @@ export const EXPERIENCE = [
   {
     date: "3 months",
     title: "Research Intern",
-    company: "AI, NLP, computer vision, IoT and optimization",
+    company: "University of Europe for Applied Sciences, Potsdam, Germany",
     points: [
       "Contributed to research with papers accepted at ASEC 2026 and the 2nd International Conference on Logistics (ICL 2027).",
-      "Worked across the full research cycle: literature review, problem formulation, methodology design, implementation, experiments and evaluation.",
+      "Worked across AI, NLP, computer vision, IoT and optimization, through the full research cycle: literature review, problem formulation, methodology design, implementation, experiments and evaluation.",
       "Interpreted results, prepared papers and technical documentation, and communicated findings.",
     ],
   },
