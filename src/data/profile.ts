@@ -159,7 +159,7 @@ export const STATS = [
 
 export const EXPERIENCE = [
   {
-    date: "3 months",
+    date: "Jul 2026 – Sep 2026",
     title: "Research Intern",
     company: "University of Europe for Applied Sciences, Potsdam, Germany",
     points: [

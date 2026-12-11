@@ -32,7 +32,7 @@ export default function Footer5() {
           </div>
 
           <div className="pf-signoff" aria-hidden="true">
-            I&apos;m <img src={PROFILE.portrait} alt="" width={1064} height={1598} loading="lazy" /> {PROFILE.firstName}
+            I&apos;m {PROFILE.firstName}
           </div>
         </div>
       </div>

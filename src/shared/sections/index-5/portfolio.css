@@ -80,8 +80,7 @@
 .pf-contact span { color: var(--at-neutral-500); }
 .pf-contact a { color: var(--at-neutral-900); font-weight: 600; overflow-wrap: anywhere; text-align: right; }
 .pf-contact a:hover { color: var(--at-theme-primary); }
-.pf-signoff { display: flex; align-items: flex-end; justify-content: center; gap: 0.12em; padding-top: 50px; color: var(--at-neutral-900); font-size: min(17vw, 230px); font-weight: 600; line-height: 1.05; letter-spacing: -0.06em; white-space: nowrap; }
-.pf-signoff img { width: auto; height: 1.45em; max-width: none; align-self: flex-end; }
+.pf-signoff { display: flex; justify-content: center; padding: 50px 0 20px; color: var(--at-neutral-900); font-size: min(17vw, 230px); font-weight: 600; line-height: 1.05; letter-spacing: -0.06em; white-space: nowrap; }
 
 /* Side menu */
 .pf-side-nav { display: flex; flex-direction: column; margin: 10px 0 40px; }
