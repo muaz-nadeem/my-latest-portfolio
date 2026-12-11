@@ -1,3 +1,4 @@
+import "@/shared/sections/index-5/portfolio.css";
 import React from "react";
 import ReactDOM from "react-dom/client";
 import { BrowserRouter } from "react-router-dom";
